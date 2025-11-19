@@ -8,7 +8,7 @@ The project was developed as part of a research study at the University of Preto
 ##  Overview
 
 Most existing deepfake detectors analyse only the **visual** stream, ignoring manipulated audio.  
-This project introduces a **fusion-based approach** that combines four specialised models — two visual and two audio — and integrates their learned features using a mid-level fusion network.
+This project introduces a **fusion-based approach** that combines four specialised models, two visual and two audio, and integrates their learned features using a mid-level fusion network.
 
 The result is a **balanced and robust detection system** capable of identifying deepfakes even when one modality appears authentic.
 
@@ -146,13 +146,5 @@ All metrics were calculated at the **video level** by averaging frame/window pre
 **Shiza Butt & Ashir Butt**  
 *University of Pretoria – COS700 Research Project*  
 Supervisor: **Dr Avinash Singh, Dr Thambo Nyathi**
-
----
-
-## License
-This project is released for **academic and research purposes only**.  
-Commercial use is prohibited without prior permission.
-
----
 
 
